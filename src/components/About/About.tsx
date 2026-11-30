@@ -82,16 +82,12 @@ export default function About() {
             <div className={styles.photoFrame}>
               <div className={styles.photoGlow} />
               <img
-                src="/erin-headshot.jpg"
-                alt="Erin Eland"
+                src="/erin-avatar.png"
+                alt="Erin's Memoji avatar"
                 className={styles.photo}
               />
               <div className={styles.photoBorder} />
             </div>
-            <p className={styles.photoCredit}>
-              Photo:{' '}
-              <a href="https://quinnkane.co.uk" target="_blank" rel="noopener noreferrer">Quinn Kane</a>
-            </p>
             <div className={styles.photoDecor1} />
             <div className={styles.photoDecor2} />
           </motion.div>
